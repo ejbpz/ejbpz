@@ -30,17 +30,13 @@ I'm a Software Developer passionate about building reliable, scalable, and well-
 
 ## 📊 GitHub Stats
 
-<p align=center>
+<div align=center>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ejbpz&layout=compact&title_color=ffffff&text_color=ffffff&theme=transparent&hide_border=true" height="165" alt="Top Languages"/>
-</p>
+</div>
 
 ## 📫 Get in Touch
 
-<p align="center">
-  <a href="mailto:edubpz08@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/ejbpz/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
+<div align="center">
+  <a href="https://linkedin.com/in/ejbpz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto: edubpz08@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logoColor=white"/></a>
+</div>
