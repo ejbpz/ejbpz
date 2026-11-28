@@ -30,7 +30,8 @@ I'm a Software Developer passionate about building reliable, scalable, and well-
 
 ## 📊 GitHub Stats
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ejbpz&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top Languages"/>
+<p align=center>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ejbpz&layout=compact&title_color=ffffff&text_color=ffffff&theme=transparent&hide_border=true" height="165" alt="Top Languages"/>
 </p>
 
 ## 📫 Get in Touch
