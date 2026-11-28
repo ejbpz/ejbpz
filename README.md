@@ -12,9 +12,9 @@ I'm a Software Developer passionate about building reliable, scalable, and well-
 
 ## ⚙️ Languages & Tools
 
-<p align="center">
+<div align="center">
   <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,angular,postgres,docker,nginx,git,html,css,tailwind,postman,rider,webstorm&perline=9&theme=dark" alt="Tech Stack"/>
-</p>
+</div>
 
 ## 🌱 Currently Exploring
 
