@@ -12,6 +12,6 @@ I'm a Software Developer passionate about building reliable, scalable, and well-
 
 ## 🥡 Languages & Tools
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,angular,postgres,docker,nginx,git,html,css,tailwind,postman,rider,webstorm&perline=8&theme=dark" alt="Tech Stack"/>
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=ejbpz&layout=compact&langs_count=6&theme=transparent&title_color=ffffff&text_color=ffffff)](https://github-stats-extended.vercel.app/api/top-langs?username=ejbpz&layout=compact&langs_count=6&theme=transparent&title_color=ffffff&text_color=ffffff)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,angular,postgres,docker,nginx,git,html,css,tailwind,postman,rider,webstorm&perline=9&theme=dark" alt="Tech Stack"/>
+</p>
