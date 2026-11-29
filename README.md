@@ -1,4 +1,4 @@
-# Hi, I'm **Eduardo**! 👺
+# Hi, **Eduardo** here!
 
 I'm a Software Developer passionate about building reliable, scalable, and well-crafted software solutions.
 
@@ -28,15 +28,10 @@ I'm a Software Developer passionate about building reliable, scalable, and well-
 - Enjoy exploring how things work under the hood.
 - Curious about technology beyond software development.
 
-## 📊 GitHub Stats
-
-<div align=center>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ejbpz&layout=compact&title_color=ffffff&text_color=ffffff&theme=transparent&hide_border=true" height="165" alt="Top Languages"/>
-</div>
 
 ## 📫 Get in Touch
 
 <div align="center">
-  <a href="https://linkedin.com/in/ejbpz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/ejbpz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white"/></a>
   <a href="mailto: edubpz08@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logoColor=white"/></a>
 </div>
